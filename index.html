@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G0876 - Fjord Clepsydra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <header class="game-header">
+            <div>
+                <p class="game-id">EDUCATIONAL RHYTHM GAME · G0876</p>
+                <h1>FJORD CLEPSYDRA</h1>
+                <p class="subtitle">Master the ancient glacier water clock</p>
+            </div>
+            <div class="level-badge" id="levelBadge">LEVEL 1</div>
+        </header>
+
+        <section class="hud">
+            <div class="hud-item">
+                <span>WATER LEVEL</span>
+                <strong id="waterLevel">0%</strong>
+            </div>
+            <div class="hud-item">
+                <span>COUNTDOWN</span>
+                <strong id="timer">60</strong>
+            </div>
+            <div class="hud-item">
+                <span>COMBO</span>
+                <strong id="combo">0</strong>
+            </div>
+            <div class="hud-item">
+                <span>SCORE</span>
+                <strong id="score">0</strong>
+            </div>
+        </section>
+
+        <main class="game-board">
+            <canvas id="gameCanvas" width="1000" height="560">
+                Your browser does not support Canvas.
+            </canvas>
+
+            <div class="overlay" id="startScreen">
+                <h2>FJORD CLEPSYDRA</h2>
+                <p>Align the glacier water clocks.<br>
+                Match vessel levels and master the timing!</p>
+                <button id="startButton">START LEVEL 1</button>
+            </div>
+
+            <div class="overlay hidden" id="resultScreen">
+                <h2 id="resultTitle">MISSION COMPLETE</h2>
+                <p id="resultMessage"></p>
+                <button id="nextButton">NEXT LEVEL</button>
+                <button id="retryButton">RESTART</button>
+            </div>
+        </main>
+
+        <section class="instructions">
+            <h2>MISSION INSTRUCTIONS</h2>
+            <p id="instructionText">
+                Watch the water flow and press SPACE when the vessel levels align.
+                Build combos to extend the countdown.
+            </p>
+            <div class="controls">
+                <span>SPACE / ENTER – Align</span>
+                <span>R – Restart</span>
+            </div>
+        </section>
+
+        <footer>
+            G0876: FJORD CLEPSYDRA · TWO-LEVEL CHALLENGE
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
